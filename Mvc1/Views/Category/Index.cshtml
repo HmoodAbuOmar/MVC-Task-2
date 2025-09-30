@@ -1,0 +1,15 @@
+﻿    <!DocType Html>
+<html>
+<head>
+
+</head>
+<body>
+ <ul>
+        @foreach (var item in @Model)
+        {
+            <li>
+                @item.Name <a href="/category/details/@item.Id">Details</a></li>
+     }
+</ul>
+</body>
+</html>

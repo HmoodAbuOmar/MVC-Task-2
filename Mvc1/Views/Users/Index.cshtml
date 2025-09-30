@@ -1,0 +1,40 @@
+﻿<!DocType Html>
+<html>
+<head>
+
+</head>
+<body>
+    <h1>GetAll</h1>
+    @foreach (var user in @Model)
+    {
+        <h2>@user</h2>
+    }
+    <ul>
+        @foreach (var user in @Model)
+        {
+            <li>@user</li>
+        }
+    </ul>
+    <table border="1">
+        <thead>
+            <th>Name</th>
+        </thead>
+        <tbody>
+            @foreach(var item in @Model)
+            {
+                <tr>
+                    <td>
+                        @item
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <select>
+            @foreach(var item in @Model)
+            {
+            <option>@item</option>
+        }
+    </select>
+</body>
+</html>

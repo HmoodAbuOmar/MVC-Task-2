@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|c:\\users\\hmood\\onedrive\\documents\\mvc1\\mvc1\\mvc1\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|solutionrelative:mvc1\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|c:\\users\\hmood\\onedrive\\documents\\mvc1\\mvc1\\mvc1\\views\\category\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|solutionrelative:mvc1\\views\\category\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|c:\\users\\hmood\\onedrive\\documents\\mvc1\\mvc1\\mvc1\\views\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|solutionrelative:mvc1\\views\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|c:\\users\\hmood\\onedrive\\documents\\mvc1\\mvc1\\mvc1\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|solutionrelative:mvc1\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|c:\\users\\hmood\\onedrive\\documents\\mvc1\\mvc1\\mvc1\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|solutionrelative:mvc1\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|c:\\users\\hmood\\onedrive\\documents\\mvc1\\mvc1\\mvc1\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|solutionrelative:mvc1\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|c:\\users\\hmood\\onedrive\\documents\\mvc1\\mvc1\\mvc1\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|solutionrelative:mvc1\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|c:\\users\\hmood\\onedrive\\documents\\mvc1\\mvc1\\mvc1\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|solutionrelative:mvc1\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|c:\\users\\hmood\\onedrive\\documents\\mvc1\\mvc1\\mvc1\\migrations\\20250930160157_addca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|solutionrelative:mvc1\\migrations\\20250930160157_addca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|c:\\users\\hmood\\onedrive\\documents\\mvc1\\mvc1\\mvc1\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|solutionrelative:mvc1\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|c:\\users\\hmood\\onedrive\\documents\\mvc1\\mvc1\\mvc1\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECA2855-1E99-457C-ABBE-046A5E6E9CB7}|Mvc1\\Mvc1.csproj|solutionrelative:mvc1\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mvc1\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Mvc1\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T16:16:03.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Views\\Category\\Details.cshtml",
+              "RelativeDocumentMoniker": "Mvc1\\Views\\Category\\Details.cshtml",
+              "ToolTip": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Views\\Category\\Details.cshtml",
+              "RelativeToolTip": "Mvc1\\Views\\Category\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T16:20:01.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Views\\Details.cshtml",
+              "RelativeDocumentMoniker": "Mvc1\\Views\\Details.cshtml",
+              "ToolTip": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Views\\Details.cshtml",
+              "RelativeToolTip": "Mvc1\\Views\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T16:12:52.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Mvc1\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Mvc1\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T15:34:53.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Mvc1\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Mvc1\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T15:01:37.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mvc1\\Views\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "Mvc1\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T14:06:49.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Views\\Users\\Details.cshtml",
+              "RelativeDocumentMoniker": "Mvc1\\Views\\Users\\Details.cshtml",
+              "ToolTip": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Views\\Users\\Details.cshtml",
+              "RelativeToolTip": "Mvc1\\Views\\Users\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T14:17:22.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "Mvc1\\Views\\Users\\Create.cshtml",
+              "ToolTip": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "Mvc1\\Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T14:14:40.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250930160157_addca.cs",
+              "DocumentMoniker": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Migrations\\20250930160157_addca.cs",
+              "RelativeDocumentMoniker": "Mvc1\\Migrations\\20250930160157_addca.cs",
+              "ToolTip": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Migrations\\20250930160157_addca.cs",
+              "RelativeToolTip": "Mvc1\\Migrations\\20250930160157_addca.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T16:01:57.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Mvc1\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Models\\Category.cs",
+              "RelativeToolTip": "Mvc1\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T15:06:00.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Mvc1\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\hmood\\OneDrive\\Documents\\mvc1\\Mvc1\\Mvc1\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Mvc1\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T13:56:59.056Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
