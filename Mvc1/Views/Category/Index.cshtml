@@ -1,15 +1,23 @@
-﻿    <!DocType Html>
+﻿<!DocType Html>
 <html>
 <head>
 
 </head>
 <body>
- <ul>
+    <h1>All Category</h1>
+
+    <a href="/category/create">Create</a>
+    <ul>
         @foreach (var item in @Model)
         {
             <li>
-                @item.Name <a href="/category/details/@item.Id">Details</a></li>
-     }
-</ul>
+                @item.Name
+                <a href="/category/details/@item.Id" class="btn btn-outline-info">Details</a>
+                <a href="/category/delete/@item.Id" class="btn btn-outline-danger">Delete</a>
+                <a href="/category/Edit/@item.Id" class="btn btn-outline-danger">Edit</a> 
+            </li>
+
+        }
+    </ul>
 </body>
 </html>

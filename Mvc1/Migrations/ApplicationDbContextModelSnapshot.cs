@@ -29,9 +29,14 @@ namespace Mvc1.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
-                    b.Property<string>("Name")
+                    b.Property<string>("Description")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(10)
+                        .HasColumnType("nvarchar(10)");
 
                     b.HasKey("Id");
 
@@ -41,16 +46,19 @@ namespace Mvc1.Migrations
                         new
                         {
                             Id = 1,
+                            Description = "labbbbabbb",
                             Name = "hmood"
                         },
                         new
                         {
                             Id = 2,
+                            Description = "labbbbabbb",
                             Name = "hmood2"
                         },
                         new
                         {
                             Id = 3,
+                            Description = "labbbbabbb",
                             Name = "hmood3"
                         });
                 });

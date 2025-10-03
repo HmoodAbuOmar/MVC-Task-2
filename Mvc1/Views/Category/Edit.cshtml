@@ -1,0 +1,19 @@
+﻿@model Category
+
+<h2>Edit Category</h2>
+
+<form asp-action="Edit" method="post">
+
+        <div class="mb-3">
+        <label for="Name"  class="form-label">Category Name</label>
+        <input type="text" id="Name" name="name" value="@Model.Name" class="form-control"/>
+        <span class="text-danger" asp-validation-for="Name"></span>
+         </div>
+    <div class="mb-3">
+        <label for="desc" class="form-label">Category Description</label>
+        <input type="text" id="desc" name="Description" value="@Model.Description" class="form-control" />
+        <span class="text-danger" asp-validation-for="Description"></span>
+    </div>
+
+    <button type="submit">Save Edit</button>
+</form>

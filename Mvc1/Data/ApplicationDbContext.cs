@@ -3,7 +3,7 @@ using Mvc1.Models;
 
 namespace Mvc1.Data
 {
-    public class ApplicationDbContext :DbContext
+    public class ApplicationDbContext : DbContext
     {
         public DbSet<Category> Categories { get; set; }
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
@@ -15,9 +15,9 @@ namespace Mvc1.Data
         {
             base.OnModelCreating(modelBuilder);
             modelBuilder.Entity<Category>().HasData(
-                new Category { Id = 1, Name = "hmood" },
-                new Category { Id = 2, Name = "hmood2" },
-                new Category { Id = 3, Name = "hmood3" }
+                new Category { Id = 1, Name = "hmood", Description = "labbbbabbb" },
+                new Category { Id = 2, Name = "hmood2", Description = "labbbbabbb" },
+                new Category { Id = 3, Name = "hmood3", Description = "labbbbabbb" }
                 );
         }
     }
