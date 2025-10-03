@@ -44,7 +44,7 @@ namespace Mvc1.Controllers
         public IActionResult Edit(int id)
         {
             var category = context.Categories.Find(id);
-            return View(category);
+            return View("Edit", category);
         }
 
 
